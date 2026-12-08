@@ -161,7 +161,8 @@ Execute the program using runserver command.
 ```
 
 ## OUTPUT
-<img width="1920" height="1080" alt="Screenshot 2026-12-08 103437" src="https://github.com/user-attachments/assets/42929566-316b-4521-879b-b95ef12ffa07" />
+<img width="997" height="745" alt="image" src="https://github.com/user-attachments/assets/7e8b88ae-aa28-45d7-9993-f44d8f6117ad" />
+
 
 
 ## RESULT
